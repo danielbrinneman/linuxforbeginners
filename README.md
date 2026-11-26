@@ -9,7 +9,7 @@ A starter guide for beginners switching to Linux. [Buy me a tea or gluten-free s
 * [Balena Etcher](https://etcher.balena.io/){:target="_blank"} to burn the ISO to the USB stick so it is bootable. Use [Ventoy](https://www.ventoy.net/en/download.html){:target="_blank"} to try multiple distros (burn Ventoy once with Balena Etcher then drop ISOs into USB drive)
 * Back up all your computer's data to an external unencrypted drive before proceeding.
 * The keyboard key to repeatedly push to get into your computer’s Boot menu or BIOS to change the boot order.
-* Disable BitLocker in Windows (decrypt your data) and Secure Boot in BIOS
+* Disable BitLocker in Windows (decrypt your data before leaving Windows) and Secure Boot in BIOS
 * Choose third-party media codecs when asked during installation (depends on distro chosen)
 
 ## Minimum hardware to run slimmer distros such as XFCE or Puppy Linux
@@ -21,6 +21,21 @@ A starter guide for beginners switching to Linux. [Buy me a tea or gluten-free s
 * 8 GB RAM
 * 256 GB or larger SSD
 * Latest CPU and GPU (not integrated for use with DaVinci Resolve)
+
+## Basics of searching for help with Linux
+Brave AI gives best technical answers at search.brave.com
+1. Put in your Linux name and version, get more specific with version number.
+2. Follow that with previous year or current year if you're looking for updated information.
+3. Follow that with your question like you would ask anyone even if you don't understand the jargon followed by a question mark.
+4. Refine your search or change the wording in the question if you don't get good results.
+
+## Where to find more help
+* Built-in IRC chat, like Matrix on Linux Mint Cinnamon
+* Documentation
+* Forums
+* Books
+* YouTube
+* AI or LLM of your choice
 
 ## Workflows on Linux
 1. [Arnold Bosman](https://substack.com/@bosmana63/posts){:target="_blank"} has written a series of posts about his move away from big tech: Google Workspace to Proton, Adobe to Affinity, Windows to Ubuntu, and Microsoft Office to OnlyOffice and Nextcloud.

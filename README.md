@@ -194,6 +194,9 @@ Brave AI gives best technical answers at search.brave.com
 * [284 Days Later: My Linux Journey So Far](https://www.youtube.com/watch?v=IMlxRYQhjmE){:target=“_blank”} - The host reflects on his multi-year journey exploring various Linux distributions, moving from Ubuntu and Linux Mint to CachyOS. He explains distribution features, gaming compatibility through Proton, desktop customization, and software alternatives.
   - Duration in minutes: 29 minutes
 
+* [Linux for your Grandma](https://youtu.be/WX1gASZLraA?si=XrL0FgKtPj9JiwqX) - Long video explaining everything from a beginner's point of view.
+  - Duration in minutes: 87 minutes 
+
 ## Advanced Videos
 * [Linux on a Dell Optiplex (Pop OS)](https://youtu.be/l6UHK66Kxmk?si=gT4b1Z9Pd3I83aiY){:target=“_blank”} - The creator documents downloading Pop!_OS and installing it onto a Dell Optiplex desktop using a flash drive created with Balena Etcher. Despite minor black screen delays during setup, they demonstrate smooth web browsing, document creation, local network media streaming, and functional gaming performance via Steam and PSP emulation.
   - Duration in minutes: 12 minutes

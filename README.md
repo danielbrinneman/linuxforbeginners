@@ -12,6 +12,9 @@ A starter guide for beginners switching to Linux. [Buy me a tea or gluten-free s
 * Disable BitLocker in Windows (decrypt your data before leaving Windows) and Secure Boot in BIOS
 * Choose third-party media codecs when asked during installation (depends on distro chosen)
 
+## Comparison Videos
+* [ZorinOS vs Linux Mint Debian](https://youtu.be/mbp-SIhpxKA?si=xfHpN_aDCFLKQPoV){:target="_blank"}
+
 ## Minimum hardware to run slimmer distros such as XFCE or Puppy Linux
 * 2 GB RAM
 * 128 GB HDD or SSD

@@ -82,6 +82,7 @@ Brave AI gives best technical answers at search.brave.com
 11. [Prism Launcher](https://prismlauncher.org/){:target="_blank"} - Minecraft
 12. [Search Flathub for “game launcher”](https://flathub.org/en/apps/search?q=game%20launcher){:target="_blank"}
 13. [Epic Games Launcher](https://store.epicgames.com/news/epic-games-launcher-preview){:target="_blank"}
+14. [Owler Game Launcher](https://git.pika-os.com/custom-gui-packages/owler/releases){:target="_blank"} - Built in Rust, Better than Heroic allegedly, may not need Steam 
 
 ## Windows software on Linux
 1. [WinBoat](https://winboat.app/){:target="_blank"}
